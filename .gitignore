@@ -1,0 +1,8 @@
+# Ignore temp/problematic folders
+deep_seek/
+cloude/
+# common
+__pycache__/
+*.pyc
+*.pyo
+*.swp
