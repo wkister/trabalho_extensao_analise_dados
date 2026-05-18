@@ -6,3 +6,7 @@ __pycache__/
 *.pyc
 *.pyo
 *.swp
+
+# Ignore programas compilados chamados 'cliente' e 'servidor' em qualquer pasta
+cliente
+servidor
